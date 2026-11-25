@@ -61,6 +61,6 @@ Custom Python coding, automation, games, IT solutions — Helena / East Helena, 
 📧 info@grizzlyse.com  
 📱 (406) 439-8127  
 
-Dicks out for Harambe... and solid tech support. 🐻
+A retro coding tribute from Grizzly System Engineering. 🐻
 
 RIP Harambe (2016–forever in our hearts/memes)

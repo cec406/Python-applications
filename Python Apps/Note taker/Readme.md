@@ -42,10 +42,13 @@ Status bar shows current journal and save location
 Grizzly branding and professional look
 
 Quick Start
-Double-click run.bat (recommended)
-or from cmd:
-Bashcd "Python Apps/Note taker"
+
+From the repository root:
+
+```sh
+cd "Python Apps/Note taker"
 python note_taker_gui.py
+```
 Enter title → start typing in the big box → click Save Changes → use other buttons as needed.
 Requirements (both versions)
 

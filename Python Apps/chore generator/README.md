@@ -1,58 +1,20 @@
 # Chore Generator
 
-A simple, offline Python tool to randomly generate household chores and tasks. Perfect for families, roommates, or anyone looking to make chore assignment fair, fun, and hassle-free.
+A console-based Python project that shuffles a built-in chore list and assigns one chore to each entered name. Built by **Grizzly System Engineering**.
 
-Built by **Grizzly System Engineering** — reliable Montana IT solutions for home and business.
+## Run it
 
-## Why This Tool?
+From this directory, use the standard-library version:
 
-- Struggling to decide "who does what" around the house?
-- Want a quick, unbiased way to create daily/weekly chore lists?
-- Need something private, no apps/subscriptions/tracking?
+```sh
+python choresNoFig.py
+```
 
-This lightweight script generates randomized or categorized chore suggestions you can run locally in seconds.
+Enter names one at a time and type `done` to see the assignments. If there are more names than chores, the list cycles. To customize the chores, edit the list in the script.
 
-## Features
+[`chores.py`](chores.py) is a second version with an ASCII-art title; it requires the `pyfiglet` package. Neither version provides daily/weekly modes or command-line flags.
 
-- **Random chore generation** from a built-in list of common household tasks
-- **Customizable** — easily edit the chore pool in the code
-- **Options for**:
-  - Number of chores per run
-  - Daily vs. weekly mode
-  - Assign to people (optional simple input)
-- **Console-based** (easy to run in any terminal)
-- **100% offline & private** — no internet, no data leaves your machine
-- Future ideas: GUI version (Tkinter), export to PDF/txt, weighted chores by difficulty
-
-## Requirements
-
-- Python 3.6+ (tested on 3.8–3.12)
-- No external libraries needed (pure Python)
-
-## Installation & Usage
-
-1. Clone or download this repo:
-   
-   git clone https://github.com/cec406/Python-applications.git
-   cd Python-applications/Python\ Apps/chore\ generator
-
-Run the generator: python chore_generator.pyExample output:textToday's Grizzly-Approved Chores (3 tasks):
-
-1. Vacuum living room and hallways
-2. Wipe down kitchen counters and appliances
-3. Take out trash and recycling
-
-Run again for a fresh list!  Optional flags (if you add argparse later): python chore_generator.py --num 5 --people "Caleb,Alex,Jordan"
-
-Customization
-Open chore_generator.py and edit the CHORES list:
-
-## CHORES 
-    "Clean bathroom sinks and mirrors",
-    "Dust shelves and furniture",
-    "Mop kitchen and bathroom floors",
-    "Wash dishes or load dishwasher",
-    # Add your own Montana-specific ones: "Shovel porch (winter special)", etc.
+[Back to the Python project index](../../README.md)
 
 
 
