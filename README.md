@@ -30,4 +30,4 @@ Other projects may require the dependencies noted above. The Titanic games load 
 
 ## More work
 
-[Live website and training apps](https://github.com/cec406/grizzlyse) · [Shop applications](https://github.com/cec406/applications) · [Cybersecurity utilities](https://github.com/cec406/Cyber) · [GitHub profile](https://github.com/cec406)
+[Engineering portfolio](https://github.com/cec406/Projects) · [Live website and training apps](https://github.com/cec406/grizzlyse) · [Shop applications](https://github.com/cec406/applications) · [Cybersecurity utilities](https://github.com/cec406/Cyber) · [GitHub profile](https://github.com/cec406)
