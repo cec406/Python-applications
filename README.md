@@ -1,6 +1,8 @@
 # Python Applications
 
-A collection of small Python utilities and games, ranging from command-line scripts to Tkinter and Pygame interfaces. Each project lives in its own folder; follow the source links below to explore the implementation.
+Small Python utilities and games, ranging from command-line scripts to Tkinter and Pygame interfaces. Start with the **Note Taker** for desktop UI and file persistence, **Crusader Fantasy** for JSON save/load and branching state, or **Harambe Escape** for a Pygame loop and collision handling.
+
+**[Python in the live portfolio](https://grizzlyse.com/projects/#python) · [Games catalog](https://grizzlyse.com/projects/#games) · [Python/SQLite shop reference](https://github.com/cec406/Projects/tree/main/shop-operations)**
 
 ## Applications
 
@@ -26,7 +28,22 @@ For a standard-library example, run the following from the repository root:
 python "Python Apps/chore generator/choresNoFig.py"
 ```
 
-Other projects may require the dependencies noted above. The Titanic games load images by relative filename, so run them from their project directory.
+For the GUI note taker, use a desktop Python installation with Tkinter available (`python -m tkinter` opens a test window). Python games that use Pygame need that dependency in their environment. From the repository root:
+
+```sh
+python "Python Apps/Note taker/note_taker_gui.py"
+python "Python Games/Crusader_Fantasy/game.py"
+```
+
+Run Pygame samples from their own directories so relative image paths resolve:
+
+```sh
+cd "Python Games/titanicgame"
+python -m pip install pygame
+python titanic.py
+```
+
+For a larger Python case study with automated tests, see the [GrizzWorks migration rehearsal](https://github.com/cec406/Projects/tree/main/grizzworks-migration) and [edge readiness kit](https://github.com/cec406/Projects/tree/main/edge-readiness).
 
 ## More work
 
