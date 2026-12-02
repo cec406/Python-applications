@@ -8,7 +8,7 @@ Built by **Grizzly System Engineering** – East Helena, Montana
 Two versions of a clean, private, 100% local note-taking/journaling app — no cloud, no account, no tracking.  
 Perfect for personal reflections, Bible study notes, business ideas, client recaps, or daily thoughts.
 
-Both tools save everything as plain `.txt` files in the same folder as the script — fully under your control.
+Both tools save notes as plain `.txt` files in the same folder as the script. They do not encrypt or password-protect those files; use fictional notes when evaluating them.
 
 ## Available Tools
 
@@ -16,18 +16,22 @@ Both tools save everything as plain `.txt` files in the same folder as the scrip
 Straightforward command-line tool for terminal users.
 
 **Features**
-- Create unlimited named journals (spaces become underscores in filename)
+- Create named journals (spaces become underscores in the filename)
 - Add notes continuously (type lines, end with `done`)
 - View full journal content with word count
 - Append summaries (type/paste manually)
 - Clear menu + colorful output (via colorama)
 - Graceful exit with full file path
 
-**Quick Start**
+**Quick Start** (from the repository root)
 
+```sh
+python -m pip install colorama
 cd "Python Apps/Note taker"
 python note_taker.py
-Enter title → choose menu options → type done when adding notes → pick 4 to exit.
+```
+
+Enter a title, choose a menu option, type `done` when adding notes, and pick 4 to exit.
 
 ### 2. note_taker_gui.py – GUI Edition
 Modern desktop window version for easier typing and reading.
@@ -37,8 +41,7 @@ Direct typing in main text area (no pop-up for notes)
 Save changes with one click
 Show saved journal, add summary, new journal, exit
 Buttons always visible at bottom (resize window freely)
-Clean light/dark theme (toggleable)
-Status bar shows current journal and save location
+Status bar shows the current journal and save status
 Grizzly branding and professional look
 
 Quick Start

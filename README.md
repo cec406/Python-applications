@@ -48,3 +48,5 @@ For a larger Python case study with automated tests, see the [GrizzWorks migrati
 ## More work
 
 [Engineering portfolio](https://github.com/cec406/Projects) · [Live website and training apps](https://github.com/cec406/grizzlyse) · [Shop applications](https://github.com/cec406/applications) · [Cybersecurity utilities](https://github.com/cec406/Cyber) · [GitHub profile](https://github.com/cec406)
+
+Recruiting inquiries: [cclark@grizzlyse.com](mailto:cclark@grizzlyse.com).
